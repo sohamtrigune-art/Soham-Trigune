@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Counter Application</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <main class="app-card counter-card">
+    <a class="back-link" href="index.html">← Home</a>
+    <h1>▦ Counter Application</h1>
+    <div id="counterValue" class="counter-value zero" aria-live="polite">0</div>
+    <div class="counter-buttons">
+      <button id="decrementBtn" class="btn red" type="button">− Decrement</button>
+      <button id="incrementBtn" class="btn green" type="button">＋ Increment</button>
+      <button id="resetBtn" class="btn gray" type="button">↻ Reset</button>
+    </div>
+    <p class="hint">The number changes color based on its value.</p>
+  </main>
+</body>
+</html>
